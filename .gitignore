@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+data/
+work/
+init/
+runs/
+*.pt
+*.ply
+*.npy
+*.npz

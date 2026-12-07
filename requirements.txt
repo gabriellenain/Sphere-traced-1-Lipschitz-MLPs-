@@ -1,0 +1,6 @@
+torch>=2.1
+numpy
+scipy
+scikit-image
+trimesh
+imageio
